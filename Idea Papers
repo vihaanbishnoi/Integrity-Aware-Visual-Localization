@@ -1,2 +1,15 @@
 Real-time automotive night-vision system for drivers to inhibit headlight glare of the 
-oncoming vehicles and enhance road visibility
+oncoming vehicles and enhance road visibility\
+
+
+CNN learns with glare and not glare
+1. d with 10%vglare more %
+glare dection name
+
+1. dataset
+2. glare sythetically added
+3. glare classification
+4. iage restoration
+5. object detection 
+6. novelty traffic sign
+citations 
