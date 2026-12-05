@@ -1,0 +1,5 @@
+# Reserved policy profile. Not loaded by the scaffold runner.
+profile_id: general
+version: 0
+status: draft
+rules: []

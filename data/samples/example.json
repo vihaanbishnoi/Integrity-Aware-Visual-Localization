@@ -1,0 +1,8 @@
+{
+  "session_id": "fictional-demo-001",
+  "turns": [
+    {"speaker": "agent", "text": "Hello, I am an automated assistant calling about your account."},
+    {"speaker": "customer", "text": "Please stop calling me."},
+    {"speaker": "agent", "text": "I understand. Goodbye."}
+  ]
+}

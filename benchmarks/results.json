@@ -1,0 +1,13 @@
+{
+  "scope": "scaffold JSON loading and summary only; no safety verification",
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "iterations": 1000,
+  "sample_turns": 3,
+  "workload": "single process; repeated bundled sample; filesystem cache may be warm",
+  "latency_ms": {
+    "median": 0.3438500571064651,
+    "p95": 1.2452000519260764,
+    "p99": 2.0050000166520476
+  }
+}
